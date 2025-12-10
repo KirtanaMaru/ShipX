@@ -91,12 +91,13 @@ This project is for **assignment purposes only**.
 ## ⚙️ Installation
 
 1. **Clone the repository:**  
-bash
+```bash
 git clone https://github.com/KirtanaMaru/ShipX.git
 cd ShipX
-Install dependencies:
 
-bash
+2.Install dependencies:
+
+```bash
 Copy code
 composer install
 npm install
